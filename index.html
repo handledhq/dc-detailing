@@ -99,6 +99,9 @@ letter-spacing:.01em;padding:13px 26px 11px;margin:0;white-space:nowrap}
 .gal{display:grid;gap:14px;grid-template-columns:1fr}
 .gal figure{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:4px}
 .gal figcaption{grid-column:1/-1;color:var(--mute);font-size:14px}
+.done{display:grid;gap:14px 4px;grid-template-columns:1fr 1fr}
+.done figure{margin:0}.done img{width:100%;height:auto}.done figcaption{color:var(--mute);font-size:14px;margin-top:4px}
+.banner{display:block;width:100%;height:auto;max-height:400px;object-fit:cover}
 form{display:grid;gap:14px;margin-top:20px}
 label{display:grid;gap:6px;font:500 14px/1.2 var(--head);letter-spacing:.08em;text-transform:uppercase;color:#dfe7ee}
 input,select,textarea{font:16px/1.4 var(--body);color:#fff;background:#0b1117;border:1px solid #27445a;border-radius:10px;padding:12px;width:100%}
@@ -122,6 +125,7 @@ footer img{width:120px;margin:0 auto 10px}
  .invest{grid-template-columns:1fr 1fr}
  .two{grid-template-columns:1fr 1fr}
  .gal{grid-template-columns:1fr 1fr}
+ .done{grid-template-columns:repeat(4,1fr);gap:14px}
  .terms ul{columns:2;column-gap:44px}
  .facts{max-width:720px}
  .fid .aside{flex-direction:column}
@@ -215,6 +219,7 @@ footer img{width:120px;margin:0 auto 10px}
 <nav><a href="#interior">Interior</a><a href="#addons">Add-ons</a><a href="#carseats">Car Seats</a><a href="#annual">Annual Care</a><a href="#area">Service Area</a><a href="#contact">Contact</a></nav>
 <a class="btn sm" href="#book">Book a detail</a></div></div>
 <main id="top">
+<img class="banner" src="img/banner.jpg" srcset="img/banner-1024.jpg 1024w, img/banner.jpg 2048w" sizes="100vw" width="2048" height="768" alt="Freshly detailed truck dashboard and steering wheel" fetchpriority="high">
 <header class="hero"><div class="wrap">
 <h1 style="margin:0"><picture><source srcset="img/logo.webp" type="image/webp"><img class="logo" src="img/logo.png" width="664" height="432" alt="DC Detailing"></picture></h1>
 <p class="tag" aria-label="Cleaner, Healthier, Happier Drives"><span>CLEANER</span><i></i><span>HEALTHIER</span><i></i><span>HAPPIER DRIVES</span></p>
@@ -249,7 +254,7 @@ footer img{width:120px;margin:0 auto 10px}
 <div class="box terms"><h3>PACKAGE DETAILS:</h3><ul><li>Valid for 12 months from the date of purchase.</li><li>All four services must be used within the 12-month period.</li><li>Appointments are recommended every 3 months.</li><li>Valid for the enrolled vehicle only.</li><li>Maintenance cleans are intended to maintain a vehicle following a DC Detailing Full Interior Detail.</li><li>If the vehicle’s condition requires deep cleaning beyond a maintenance service, additional charges may apply.</li><li>Unused services expire at the end of the package term.</li><li>Packages are non-refundable.</li><li>Additional add-on services may be added at the current rate.</li></ul></div>
 </div></section>
 <section id="work" style="padding-top:0"><div class="wrap">
-<div class="rule"><h2>BEFORE &amp; AFTER</h2></div><div class="gal"><figure><img src="img/work/1-before.jpg" alt="Before: Headlight restoration" loading="lazy"><img src="img/work/1-after.jpg" alt="After: Headlight restoration" loading="lazy"><figcaption>Headlight restoration</figcaption></figure><figure><img src="img/work/2-before.jpg" alt="Before: Leather cleaning" loading="lazy"><img src="img/work/2-after.jpg" alt="After: Leather cleaning" loading="lazy"><figcaption>Leather cleaning</figcaption></figure><figure><img src="img/work/3-before.jpg" alt="Before: Door sill, GMC AT4" loading="lazy"><img src="img/work/3-after.jpg" alt="After: Door sill, GMC AT4" loading="lazy"><figcaption>Door sill, GMC AT4</figcaption></figure><figure><img src="img/work/4-before.jpg" alt="Before: Floor mat, GMC AT4" loading="lazy"><img src="img/work/4-after.jpg" alt="After: Floor mat, GMC AT4" loading="lazy"><figcaption>Floor mat, GMC AT4</figcaption></figure><figure><img src="img/work/5-before.jpg?v=2" alt="Before: Rear door sill and carpet, GMC AT4" loading="lazy"><img src="img/work/5-after.jpg?v=2" alt="After: Rear door sill and carpet, GMC AT4" loading="lazy"><figcaption>Rear door sill and carpet, GMC AT4</figcaption></figure><figure><img src="img/work/6-before.jpg" alt="Before: Driver floor mat, GMC AT4" loading="lazy"><img src="img/work/6-after.jpg" alt="After: Driver floor mat, GMC AT4" loading="lazy"><figcaption>Driver floor mat, GMC AT4</figcaption></figure></div></div></section>
+<div class="rule"><h2>BEFORE &amp; AFTER</h2></div><div class="gal"><figure><img src="img/work/1-before.jpg" alt="Before: Headlight restoration" loading="lazy"><img src="img/work/1-after.jpg" alt="After: Headlight restoration" loading="lazy"><figcaption>Headlight restoration</figcaption></figure><figure><img src="img/work/2-before.jpg" alt="Before: Leather cleaning" loading="lazy"><img src="img/work/2-after.jpg" alt="After: Leather cleaning" loading="lazy"><figcaption>Leather cleaning</figcaption></figure><figure><img src="img/work/3-before.jpg" alt="Before: Door sill, GMC AT4" loading="lazy"><img src="img/work/3-after.jpg" alt="After: Door sill, GMC AT4" loading="lazy"><figcaption>Door sill, GMC AT4</figcaption></figure><figure><img src="img/work/4-before.jpg" alt="Before: Floor mat, GMC AT4" loading="lazy"><img src="img/work/4-after.jpg" alt="After: Floor mat, GMC AT4" loading="lazy"><figcaption>Floor mat, GMC AT4</figcaption></figure></div><div class="rule" style="margin-top:34px"><h2>JUST DETAILED</h2></div><div class="done"><figure><img src="img/work/clean-1.jpg" width="900" height="900" alt="After detailing: Rear door sill, GMC AT4" loading="lazy"><figcaption>Rear door sill, GMC AT4</figcaption></figure><figure><img src="img/work/clean-2.jpg" width="900" height="900" alt="After detailing: Carpet, GMC AT4" loading="lazy"><figcaption>Carpet, GMC AT4</figcaption></figure><figure><img src="img/work/clean-3.jpg" width="900" height="900" alt="After detailing: Driver floor mat, GMC AT4" loading="lazy"><figcaption>Driver floor mat, GMC AT4</figcaption></figure><figure><img src="img/work/clean-4.jpg" width="900" height="900" alt="After detailing: Driver floor mat, GMC AT4" loading="lazy"><figcaption>Driver floor mat, GMC AT4</figcaption></figure></div></div></section>
 <section id="how"><div class="wrap">
 <h2 class="brush sm b3">HOW BOOKING WORKS</h2>
 <ol class="steps">
